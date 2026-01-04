@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>رزومه من - تمرین Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .carousel-item img {
+            height: 300px; /* ارتفاع ثابت برای تصاویر اسلایدر */
+            object-fit: cover; /* مطمئن شدن از پوشش کامل ناحیه */
+        }
+        .progress-bar {
+            background-color: #0d6efd; /* رنگ آبی پیش‌فرض */
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">نام و نام خانوادگی</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#about">درباره من</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">مهارت‌ها</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">تجربیات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#contactModal">تماس</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        
+        <section class="mb-5">
+            <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="https://picsum.photos/id/1015/1200/400" class="d-block w-100" alt="تصویر ۱">
+                        <div class="carousel-caption d-none d-md-block bg-dark opacity-75">
+                            <h5>نمونه کار ۱: طراحی وب</h5>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/id/1018/1200/400" class="d-block w-100" alt="تصویر ۲">
+                        <div class="carousel-caption d-none d-md-block bg-dark opacity-75">
+                            <h5>نمونه کار ۲: توسعه بک‌اند</h5>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="https://picsum.photos/id/1025/1200/400" class="d-block w-100" alt="تصویر ۳">
+                        <div class="carousel-caption d-none d-md-block bg-dark opacity-75">
+                            <h5>نمونه کار ۳: اپلیکیشن موبایل</h5>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">قبلی</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">بعدی</span>
+                </button>
+            </div>
+        </section>
+
+        <section id="about" class="row mb-5">
+            <div class="col-lg-4 col-md-12 mb-4">
+                <img src="https://picsum.photos/300/300" class="img-fluid rounded-circle shadow-lg" alt="تصویر پروفایل">
+            </div>
+            <div class="col-lg-8 col-md-12">
+                <h2>درباره من</h2>
+                <p class="lead">من یک توسعه‌دهنده وب هستم با تجربه در طراحی سایت‌های واکنش‌گرا و کار با فریم‌ورک‌هایی مانند Bootstrap.</p>
+                <p>علاقه‌مند به یادگیری تکنولوژی‌های جدید و بهینه‌سازی عملکرد وب‌سایت‌ها.</p>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+                    اطلاعات تماس
+                </button>
+            </div>
+        </section>
+
+        <section id="skills" class="mb-5">
+            <h2 class="text-center mb-4">مهارت‌ها</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-header bg-primary text-white">
+                            مهارت‌های فنی
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">HTML/CSS</h5>
+                            <div class="progress mb-3" role="progressbar" aria-label="HTML/CSS" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar" style="width: 95%">95%</div>
+                            </div>
+
+                            <h5 class="card-title">Bootstrap</h5>
+                            <div class="progress mb-3" role="progressbar" aria-label="Bootstrap" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar" style="width: 90%">90%</div>
+                            </div>
+                            
+                            <h5 class="card-title">JavaScript</h5>
+                            <div class="progress mb-3" role="progressbar" aria-label="JavaScript" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                                <div class="progress-bar" style="width: 75%">75%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-header bg-success text-white">
+                            مهارت‌های نرم
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">کار تیمی</li>
+                                <li class="list-group-item">حل مسئله</li>
+                                <li class="list-group-item">مدیریت زمان</li>
+                                <li class="list-group-item">انعطاف‌پذیری</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="mb-5">
+            <h2 class="text-center mb-4">تجربیات کاری</h2>
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-info shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-info">توسعه‌دهنده فرانت‌اند جونیور</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">شرکت الف - ۱۳۹۸ تا ۱۴۰۰</h6>
+                            <p class="card-text">طراحی و توسعه رابط کاربری بیش از ۱۰ وب‌سایت با استفاده از Bootstrap و jQuery.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <div class="card border-info shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-info">فریلنسر طراحی وب</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">پروژه‌های مستقل - ۱۴۰۰ تا کنون</h6>
+                            <p class="card-text">ارائه خدمات طراحی واکنش‌گرا و بهینه‌سازی سرعت سایت برای مشتریان کوچک و متوسط.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div> <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="contactModalLabel">اطلاعات تماس کامل</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>**ایمیل:** example@email.com</p>
+                    <p>**تلفن:** ۰۹۱۲-XXX-XXXX</p>
+                    <p>**لینکدین:** [آدرس پروفایل]</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">بستن</button>
+                    <a href="mailto:example@email.com" class="btn btn-primary">ارسال ایمیل</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
